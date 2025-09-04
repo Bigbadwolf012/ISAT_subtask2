@@ -1,0 +1,14 @@
+git init
+git add .
+git commit -m "Initial commit: added base converter program structure"
+git add .
+git commit -m "Added decToBin() and binToDec() functions with basic testing"
+
+git add .
+git commit -m "Implemented decToHex() and hexToDec() functions with uppercase/lowercase support"
+
+git add .
+git commit -m "Added menu-driven CLI for user interaction with all conversion functions"
+
+git add .
+git commit -m "Implemented demo mode (random 0–99 to binary), improved comments, and finalized exit option"
